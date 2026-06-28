@@ -40,7 +40,7 @@ env:
 jobs:
   unsigned-ios:
     name: Build unsigned iOS app
-    runs-on: macos-latest
+    runs-on: macos-15
     defaults:
       run:
         working-directory: mobile
@@ -90,7 +90,7 @@ jobs:
 
   signed-ios:
     name: Build signed iOS IPA
-    runs-on: macos-latest
+    runs-on: macos-15
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.signed == 'true' }}
     defaults:
       run:
